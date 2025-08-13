@@ -3,7 +3,7 @@ permalink: /about/
 title: "Kdo sem?"
 ---
 
-Moje ime je <b style="color:rgb(250,0,130)">Tina Novak</b> in sem zagnana 23-letna Diplomantka Komunikologije - tržnega komuniciranja in odnosov z javnostmi ter navdušenka nad digitalnim marketingom, ki se ne boji težkih izzivov in nenehno nadgrajuje svoje znanje.
+Moje ime je <b style="color:rgb(250,0,130)">Tina Novak</b> in sem zagnana 24-letna Diplomantka Komunikologije - tržnega komuniciranja in odnosov z javnostmi ter navdušenka nad digitalnim marketingom, ki se ne boji težkih izzivov in nenehno nadgrajuje svoje znanje.
 
 #### Praktične izkušnje
 
@@ -14,7 +14,18 @@ Moja strast do marketinga se je tekom študija le še povečala, zato sem poleg 
 Svoje znanje sem nato nadgrajevala v podjetju **Proevent**, ki se ukvarja predvsem z organizacijo dogodkov, del podjetja pa sestavlja tudi marketinška agencija, ki skrbi za marketing za zunanje naročnike in pri čemer sem sama sodelovala največ. Skrbela sem predvsem za Facebook profile naročnikov, pripravljala sem organske objave - besedila in kreative, ustvarjala Email marketing kampanje s pomočjo orodja Mailchimp - mesečne novičnike, ki so bili razposlani vsem strankam in spoznala osnove Facebook oglaševanja. Poleg tega pa sem veliko sodelovala tudi pri organizaciji dogodkov, kjer sem skrbela predvsem za marketing. 
 
 ##### HS Plus
-Trenutno svoje znanje nadgrajujem v podjetju **HS Plus** kot Facebook oglaševalka. Skrbim za pripravo kampanj, ki so večinoma usmerjene h cilju konverzij, za njihovo optimizacijo in spremljanje analitike, njihovo analizo ter pripravo načrtov za prihodnost. Testiram različne kreative in besedila, s ciljem najti najbolj optimalne možnosti oglaševanja. Oglašujem izdelke iz spletne trgovine, ki ponuja širok izbor izdelkov na večini evropskih trgov. Moje delo v največji meri obsega spremljanje analitike in upravljanje z visokimi vsotami, poleg tega pa še testiranje različnih vrst in načinov kampanj (Advantage+ Shopping Campaign, A/B test, ABO, CBO, ROAS, lifetime budget in podobno), iskanje novih načinov postavljanja kampanj, spremljanja novosti na področju Mete, spremljanje trendov in opazovanje konkurence.
+Nadaljevala sem v podjetju **HS Plus** kot **Facebook oglaševalka**. Skrbela sem za pripravo kampanj, ki so bile večinoma usmerjene h cilju konverzij, za njihovo optimizacijo in spremljanje analitike, njihovo analizo ter pripravo načrtov za prihodnost. Testirala sem različne kreative in besedila, s ciljem najti najbolj optimalne možnosti oglaševanja. Oglaševala sem izdelke iz spletne trgovine, ki ponuja širok izbor izdelkov na večini evropskih trgov. Moje delo je v največji meri obsegalo spremljanje analitike in upravljanje z visokimi vsotami, poleg tega pa še testiranje različnih vrst in načinov kampanj (Advantage+ Shopping Campaign, A/B test, ABO, CBO, ROAS, lifetime budget in podobno), iskanje novih načinov postavljanja kampanj, spremljanje novosti na področju Mete, spremljanje trendov in opazovanje konkurence.
+
+#### Malinca
+Trenutno sem zaposlena kot **Specialistka za spletno oglaševanje** v podjetju **Malinca**. Moje naloge obsegajo oglaševanje na *Meta oglaševalski platformi* za tri evropske trge - pripravljam oglaševalske kampanje, večinoma s ciljem konverzij, izbiram ustrezne segmente občinstva in prilagajam proračune glede na uspešnost kampanj. Pripravljam kreative za Meta oglase, v *Canvi ali CapCut-u*, na podlagi preteklih kampanj, konkurenčnih oglasov, trendov in ciljev prodaje. 
+Oglašujem na *Google Ads oglaševalski platformi* za tri evropske trge - pripravljam oglaševalske kampanje search, display, demand gen in performance max, prilagajam proračune, nastavitve kampanj in oglasov glede na uspešnost kampanj na podlagi zastavljenih ciljev. V slabem letu, odkar sem prevzela Google oglaševanje v podjetju sem povišala mesečno prodajo na Google Ads za tudi do 100 %, v primerjavi s preteklim letom. 
+Oglašujem tudi na *Microsoft Ads oglaševalski platformi* za dva evropska trga - pripravljam oglaševalske kampanje search, display, shopping, prilagajam proračune, nastavljam kampanje in oglase glede na uspešnost kampanj. 
+*Pišem vsebinska in prodajna email sporočila*, pošiljam email marketing kampanje v platformi Active Campaign, ter spremljam rezultate in uporabljam njihove ugotovitve pri prihodnjih kampanjah.
+V okviru dela sem raziskovala potencial za *širitev na nove evropske trge*, izbrala primerne držav in izvedla testne prodajne kampanje na predlaganih trgih. Poiskala sem primerne *mikro Instagram vplivnice in vplivneže*, se z njimi dogovorila za sodelovanje, spremljala njihove objave in izvajala vso potrebno komunikacijo z njimi.
+*Urejam spletno trgovino v programu Magento*, kar obsega urejanje in dodajanje novih izdelkov, pisanje blog objav (prodajnih in neprodajnih vsebin), pripravljanje avtomatizirani email sporočil, ki jih kupci prejmejo po nakupu določenega izdelka, postavljanje prodajnih landing page-ov za izdelke, ustvarjanje kod za popuste in uporaba le-teh v oglasih, dodajanje naslovnic za spletno stran, urejanje POP UP in PUSH obvestil na spletni strani.
+*Postavljam prodajne akcije s popusti* - pisanje prodajnih email sporočil, priprava oglasov, urejanje spletne strani (besedila za landing page, naslovnica, POP UP in PUSH obvestil).
+
+
 
 ---
 
@@ -37,6 +48,8 @@ Potem sem se lotila opravljanja še malo "resnejših" in tudi bolj obsežnih te�
 *    **Digital Marketing Masterclass**, Udemy, januar 2024
 *    **Google Ads Masterclass**, Udemy, februar 2024
 *    **SEO Training**, Udemy, marec 2024
+*    **Google Ads Masterclass: Grow with Google Ads**, Udemy, april 2024
+*    **Google Ads Skillshop Certifications**, Google Ads, marec 2025
 
 ---
 

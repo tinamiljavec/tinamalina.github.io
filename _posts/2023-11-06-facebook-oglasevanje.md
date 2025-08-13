@@ -64,5 +64,4 @@ Testiramo lahko tudi različno razporeditev oglaševalskega proračuna - na kamp
 </figure>
 
 
-Toliko o osnovah Facebook oglaševanja za začetek. Upam, da bo komu ta objava vsaj malo v pomoč. V prihodnji objavi pa se malo podrobneje lotimo testiranj Advantage+ Shopping kampanj, ABO in CBO kampanj. 
-
+Toliko o osnovah Facebook oglaševanja za začetek. Upam, da bo komu ta objava vsaj malo v pomoč. 
