@@ -135,7 +135,7 @@ Dolgoročno uspejo znamke, ki **ustvarjajo kakovostno vsebino, ostanejo zveste s
 Kako veš, ali je tvoj Hook dovolj dober za objavo? Naredi si checklist teh šestih vprašanj, ali sestavi svoj checklist stvari, za katere ti misliš, da jih mora imeti dober Hook. Ko imaš obkljukane vsaj štiri, je tvoja vsebina pripravljena za objavo, do takrat pa jo lahko izboljšuješ in piliš.
 
 <figure class="align-center">
-    <img class="align-center" style="width:90%;border:3px solid;border-color:#ea3382" src="/assets/images/posts/2026-03-15-hook-point/checklist.png">
+    <img class="align-center" style="width:90%;border:3px solid;border-color:#ea3382" src="/assets/images/posts/2026-03-15-hook-point/checklist1.png">
     <figcaption style="text-align:center">Checklist</figcaption>
 </figure>
 
